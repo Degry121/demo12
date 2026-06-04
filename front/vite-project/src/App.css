@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f5f7fb;
+  color: #172033;
+  font-family: Arial, sans-serif;
+}
+
+header,
+nav,
+.top,
+.request-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+header {
+  padding: 18px 28px;
+  background: white;
+  box-shadow: 0 4px 20px #0001;
+}
+
+main {
+  padding: 30px 20px;
+}
+
+.logo {
+  border: 0;
+  background: none;
+  color: #2563eb;
+  font-size: 22px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.container,
+.card {
+  width: min(900px, 100%);
+  margin: 0 auto;
+}
+
+.small {
+  width: min(430px, 100%);
+}
+
+.wide {
+  width: min(1100px, 100%);
+}
+
+.card,
+.request-card {
+  padding: 24px;
+  background: white;
+  border: 1px solid #dfe7f3;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px #0001;
+}
+
+h1 {
+  margin: 0 0 20px;
+}
+
+p {
+  margin: 6px 0 0;
+  color: #667085;
+}
+
+form {
+  display: grid;
+  gap: 14px;
+}
+
+input,
+select,
+button {
+  font-family: inherit;
+  font-size: 16px; 
+}
+
+input,
+select {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  outline: none; /* Убираем стандартную черную рамку */
+  transition: border-color 0.2s, box-shadow 0.2s; /* Плавность для фокуса */
+}
+
+/* УЛУЧШЕНИЕ: Красивое синее свечение, когда пользователь печатает в инпуте */
+input:focus,
+select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+button,
+.btn,
+nav a {
+  padding: 11px 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s; /* Плавное изменение прозрачности при наведении */
+}
+
+/* УЛУЧШЕНИЕ: Эффект при наведении курсора на кнопки */
+button:hover,
+.btn:hover,
+nav a:hover {
+  opacity: 0.85;
+}
+
+.link-btn {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 0;
+  background: none;
+  color: #2563eb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  text-decoration: underline; /* Подчеркивание ссылки при наведении */
+}
+
+.left {
+  margin: 0 0 14px;
+}
+
+.logout {
+  background: #172033;
+}
+
+.error {
+  margin: 0;
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.top {
+  margin-bottom: 20px;
+}
+
+.request-card {
+  margin-bottom: 14px;
+}
+
+.status {
+  min-width: 150px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold; /* Статусы лучше делать жирнее для читаемости */
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px #0001; /* Добавил легкую тень таблице */
+}
+
+table {
+  width: 100%;
+  min-width: 820px;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 14px;
+  border-bottom: 1px solid #e8eef7;
+  text-align: left;
+}
+
+th {
+  background: #f1f5f9;
+  color: #475569; /* Сделал заголовки таблицы чуть приглушенными */
+}
+
+td button {
+  margin-right: 8px;
+}
+
+.new {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.learn {
+  background: #dcfce7;
+  color: #047857;
+}
+
+.done {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.green {
+  background: #10b981;
+}
+
+.red {
+  background: #ef4444;
+}
