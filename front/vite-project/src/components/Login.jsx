@@ -22,13 +22,22 @@ export default function Login({ setUser }) {
 		<section className='card small'>
 			<h1>Вход</h1>
 			<form onSubmit={submit}>
-				<input placeholder='Логин' onChange={e => setForm({ ...form, login: e.target.value })} required />
-				<input type='password' placeholder='Пароль' onChange={e => setForm({ ...form, password: e.target.value })} required />
+				<input
+					placeholder='Логин'
+					onChange={e => setForm({ ...form, login: e.target.value })}
+					required
+				/>
+				<input
+					type='password'
+					placeholder='Пароль'
+					onChange={e => setForm({ ...form, password: e.target.value })}
+					required
+				/>
 				{error && <p className='error'>{error}</p>}
 				<button>Войти</button>
 			</form>
 			<Link className='link-btn' to='/register'>
-				Регистрация
+				Еще не зарегистрированы? Регистрация
 			</Link>
 		</section>
 	)

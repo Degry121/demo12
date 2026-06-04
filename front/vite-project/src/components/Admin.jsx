@@ -28,7 +28,7 @@ export default function Admin() {
 					<thead>
 						<tr>
 							<th>ФИО</th>
-							<th>Курс</th>
+							<th>Помещение</th>
 							<th>Дата</th>
 							<th>Оплата</th>
 							<th>Статус</th>
@@ -39,16 +39,20 @@ export default function Admin() {
 						{zayavki.map(z => (
 							<tr key={z.id}>
 								<td>{z.fio}</td>
-								<td>{z.course}</td>
+								<td>{z.room}</td>
 								<td>{z.date}</td>
 								<td>{z.pay_type}</td>
 								<td>{z.status}</td>
 								<td>
-									<button onClick={() => updateStatus(z.id, 'Идет обучение')}>
-										Обучается
+									<button
+										onClick={() => updateStatus(z.id, 'Мероприятие назначено')}
+									>
+										Назначить
 									</button>
-									<button onClick={() => updateStatus(z.id, 'Завершено')}>
-										Завершено
+									<button
+										onClick={() => updateStatus(z.id, 'Мероприятие завершено')}
+									>
+										Завершить
 									</button>
 								</td>
 							</tr>

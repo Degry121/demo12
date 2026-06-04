@@ -17,7 +17,7 @@ export default function App() {
 			<main>
 				<Routes>
 					<Route path='/' element={<Login setUser={setUser} />} />
-					<Route path='/register' element={<Register setUser={setUser} />} />
+					<Route path='/register' element={<Register />} />
 					<Route path='/dashboard' element={<Dashboard user={user} />} />
 					<Route path='/new' element={<NewRequest user={user} />} />
 					<Route path='/admin' element={<Admin />} />

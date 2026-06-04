@@ -10,6 +10,7 @@ export default function Register() {
 	function change(e) {
 		setForm({ ...form, [e.target.name]: e.target.value })
 	}
+
 	async function submit(e) {
 		e.preventDefault()
 		try {
@@ -28,6 +29,7 @@ export default function Register() {
 					name='login'
 					placeholder='Логин'
 					pattern='[A-Za-z0-9]{6,}'
+					title='Только латинские буквы и цифры, минимум 6 символов'
 					onChange={change}
 					required
 				/>
@@ -36,6 +38,7 @@ export default function Register() {
 					type='password'
 					placeholder='Пароль'
 					minLength='8'
+					title='Пароль должен содержать минимум 8 символов'
 					onChange={change}
 					required
 				/>
@@ -43,6 +46,7 @@ export default function Register() {
 					name='fio'
 					placeholder='ФИО'
 					pattern='[А-Яа-яЁё ]+'
+					title='Только кириллица и пробелы'
 					onChange={change}
 					required
 				/>
@@ -50,6 +54,7 @@ export default function Register() {
 					name='phone'
 					placeholder='8(900)123-45-67'
 					pattern='8\([0-9]{3}\)[0-9]{3}-[0-9]{2}-[0-9]{2}'
+					title='Формат: 8(900)123-45-67'
 					onChange={change}
 					required
 				/>
@@ -62,7 +67,7 @@ export default function Register() {
 				/>
 
 				{error && <p className='error'>{error}</p>}
-				<button>Зарегистрировать</button>
+				<button>Зарегистрироваться</button>
 			</form>
 			<Link className='link-btn' to='/'>
 				Назад ко входу

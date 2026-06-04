@@ -4,7 +4,7 @@ import axios from 'axios'
 
 export default function NewRequest({ user }) {
 	const [form, setForm] = useState({
-		course: 'Основы алгоритмизации и программирования',
+		room: 'Аудитория',
 		payType: 'Наличными',
 		date: '',
 	})
@@ -20,7 +20,7 @@ export default function NewRequest({ user }) {
 			...form,
 			userId: user.id,
 		})
-		navigate('/dashboard') // Возвращаем в личный кабинет
+		navigate('/dashboard')
 	}
 
 	return (
@@ -30,17 +30,18 @@ export default function NewRequest({ user }) {
 			</Link>
 			<h1>Новая заявка</h1>
 			<form onSubmit={submit}>
-				<select name='course' onChange={change}>
-					<option>Основы алгоритмизации и программирования</option>
-					<option>Основы веб-дизайна</option>
-					<option>Основы проектирования баз данных</option>
+				<select name='room' onChange={change}>
+					<option>Аудитория</option>
+					<option>Коворкинг</option>
+					<option>Кинозал</option>
 				</select>
 				<input
 					name='date'
 					placeholder='ДД.ММ.ГГГГ'
 					pattern='[0-9]{2}\.[0-9]{2}\.[0-9]{4}'
 					onChange={change}
-					required/>
+					required
+				/>
 				<select name='payType' onChange={change}>
 					<option>Наличными</option>
 					<option>Перевод по номеру телефона</option>

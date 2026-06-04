@@ -7,7 +7,6 @@ export default function Dashboard({ user }) {
 
 	useEffect(() => {
 		if (user?.id) {
-			// Запрашиваем заявки конкретного юзера
 			axios
 				.get(`http://localhost:3001/api/users/${user.id}/requests`)
 				.then(res => setZayavki(res.data))
@@ -26,7 +25,7 @@ export default function Dashboard({ user }) {
 			{zayavki.map(z => (
 				<article className='request-card' key={z.id}>
 					<div>
-						<b>{z.course}</b>
+						<b>{z.room}</b>
 						<p>
 							{z.date} - {z.pay_type}
 						</p>

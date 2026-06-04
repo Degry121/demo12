@@ -11,11 +11,15 @@ CREATE TABLE users (
 CREATE TABLE requests (
     id SERIAL PRIMARY KEY,
     user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
-    course VARCHAR(255) NOT NULL,
+    room VARCHAR(255) NOT NULL,
     date VARCHAR(50) NOT NULL,
     pay_type VARCHAR(50) NOT NULL,
     status VARCHAR(50) DEFAULT 'Новая'
 );
 
-INSERT INTO users (login, password, fio, phone, email, role) 
-VALUES ('admin', 'admin123', 'Главный Администратор', '8(999)000-00-00', 'admin@mail.ru', 'admin');
+CREATE TABLE reviews (
+    id SERIAL PRIMARY KEY,
+    user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+    request_id INTEGER REFERENCES requests(id) ON DELETE CASCADE,
+    text TEXT NOT NULL
+);

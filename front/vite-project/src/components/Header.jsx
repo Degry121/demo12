@@ -11,7 +11,7 @@ export default function Header({ user, setUser }) {
 	return (
 		<header>
 			<Link className='logo' to='/'>
-				Корочки.есть
+				Конференции.РФ
 			</Link>
 
 			{user && (
